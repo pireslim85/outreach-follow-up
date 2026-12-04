@@ -1,0 +1,16 @@
+name: 💡 功能建議
+description: 想要 App 多做什麼
+title: "[建議] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 想要的功能
+      placeholder: 用白話描述就好
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 為什麼需要（選填）
+      placeholder: 什麼情況下會用到

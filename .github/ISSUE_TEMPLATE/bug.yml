@@ -1,0 +1,49 @@
+name: 🐞 回報問題
+description: App 有地方不正常
+title: "[問題] "
+body:
+  - type: input
+    id: phone
+    attributes:
+      label: 手機型號
+      placeholder: 例：vivo iQOO 15 陸版
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android／系統版本
+      placeholder: 例：Android 15、OriginOS 5
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App 版本
+      description: App 首頁或 Releases 上寫的版本號
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 我做了什麼
+      placeholder: 1. 打開 App 2. 按了… 3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 應該要怎樣
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 實際怎樣
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: 截圖（選填）
+      description: 直接把圖片拖進來或貼上
