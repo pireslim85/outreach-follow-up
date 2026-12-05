@@ -1,8 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">我的第一個 App</string>
-    <string name="hello_title">成功了！</string>
-    <string name="hello_body">這支 App 是 GitHub 自動打包出來的。\n版本 %1$s\n\n接下來把你的點子告訴 Claude，它會把這裡改成你要的功能。</string>
-    <string name="hello_button">按我試試</string>
-    <string name="hello_toast">App 運作正常 👍</string>
+    <string name="app_name">Outreach Follow Up</string>
 </resources>

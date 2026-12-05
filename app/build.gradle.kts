@@ -8,16 +8,16 @@ val ksFile = rootProject.file("release.jks")
 val hasReleaseKey = ksFile.exists() && System.getenv("SIGNING_STORE_PASSWORD") != null
 
 android {
-    namespace = "tw.local.myapp"
+    namespace = "tw.local.outreach"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "tw.local.myapp"
+        applicationId = "tw.local.outreach"
         minSdk = 26
         targetSdk = 34
         // 每次改版都要把這兩個數字往上加
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
     }
 
     signingConfigs {
