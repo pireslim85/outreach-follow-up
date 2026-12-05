@@ -1,4 +1,4 @@
-package tw.local.outreach;
+package tw.local.outreachfollowup;
 
 import android.app.AlarmManager;
 import android.app.Notification;
@@ -15,7 +15,7 @@ import java.time.ZoneId;
 
 /** Reminds once a day at about 9:00 when someone is due. */
 public class ReminderReceiver extends BroadcastReceiver {
-    private static final String REMIND = "tw.local.outreach.REMIND";
+    private static final String REMIND = "tw.local.outreachfollowup.REMIND";
 
     @Override
     public void onReceive(Context c, Intent intent) {

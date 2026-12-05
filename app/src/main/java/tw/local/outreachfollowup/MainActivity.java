@@ -1,4 +1,4 @@
-package tw.local.outreach;
+package tw.local.outreachfollowup;
 
 import android.Manifest;
 import android.app.Activity;
@@ -6,7 +6,9 @@ import android.app.AlertDialog;
 import android.app.DatePickerDialog;
 import android.content.ClipData;
 import android.content.ClipboardManager;
+import android.content.Context;
 import android.content.pm.PackageManager;
+import android.content.res.Configuration;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.os.Build;
@@ -28,12 +30,22 @@ import org.json.JSONObject;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 
 public class MainActivity extends Activity {
     private static final String[] PLATFORMS = {
             "Instagram", "LinkedIn", "Facebook", "Email", "WhatsApp", "LINE", "TikTok", "Other"};
     private JSONArray contacts;
     private LinearLayout page;
+
+    /** Keeps the screens and date picker in English whatever the phone language is. */
+    @Override
+    protected void attachBaseContext(Context base) {
+        Locale.setDefault(Locale.US);
+        Configuration config = new Configuration(base.getResources().getConfiguration());
+        config.setLocale(Locale.US);
+        super.attachBaseContext(base.createConfigurationContext(config));
+    }
 
     @Override
     protected void onCreate(Bundle state) {
